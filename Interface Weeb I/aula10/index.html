@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Aula 10: Eventos Mágicos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-slate-50 text-slate-900 p-8">
+    <div class="max-w-3xl mx-auto space-y-6">
+
+        <!-- 1. Magia de Click -->
+        <div id="sala-precisa" class="preview-card bg-slate-900 border-slate-700">
+            <h3 class="preview-title !text-slate-400">1. click (Feitiço Lumos)</h3>
+            <div class="flex flex-col items-center gap-4">
+                <p class="text-slate-500 font-medium">A sala está escura...</p>
+                <button id="btn-lumos" class="px-6 py-2 bg-slate-700 hover
+                    :bg-slate-600 text-white rounded-full font-bold shadow-lg 
+                    border border-slate-500 transition-colors">LUMOS!</button>
+            </div>
+        </div>
+
+        <!-- 2. Magia de Mouse -->
+        <div id="campo-quadribol" class="preview-card h-[200px]">
+            <h3 class="preview-title">2. mouseenter (Pomo de Ouro)</h3>
+            <p class="text-slate-500 text-center text-sm">
+            Tente capturar o pomo de ouro com o mouse!</p>
+            <div id="pomo-de-ouro" class="absolute w-8 h-8 bg-yellow-400 
+                rounded-full border-2 border-yellow-600 shadow-[0_0_15px_#fde047] 
+                cursor-pointer flex items-center justify-center top-1/2 left-1/2 
+                transform -translate-x-1/2 -translate-y-1/2 z-10">
+                <span class="text-xs">✨</span>
+            </div>
+        </div>
+
+        <!-- 3. Magia de Teclado/Input -->
+        <div class="preview-card">
+            <h3 class="preview-title">3. input (Diário de Tom Riddle)</h3>
+            <div class="flex flex-col items-center gap-4 max-w-md mx-auto">
+                <input type="text" id="diario-input" placeholder="Escreva no diário..." 
+                class="w-full px-4 py-2 rounded-lg border-2 border-slate-300 
+                    focus:border-purple-500 focus:outline-none font-mono">
+                <div 
+                class="w-full min-h-[50px] p-4 bg-slate-100 rounded-lg 
+                    border border-slate-200 text-center italic text-emerald-800 
+                    font-serif text-lg">
+                    <span id="diario-resposta">...</span>
+                </div>
+            </div>
+        </div>
+        <div id="btn-pena">
+            <button>Clique aqui</button></div>
+        </div>
+        <p id="mensagem"></p>
+        <!-- 02 -->
+         <div id="espelho">
+            Passe aqui
+         </div>
+         <!-- 03 -->
+          <img id="personagem" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ--yVua14w63mDWVdjSiGqiUZQDvscPF8VI5X7ySYgppi5kRGl4luBoHQ8Otetv0FS5iAarrVoY0Ox58RakIwzQ53flTXmHaJ2TgNQ2Q&s">
+    <script src="magia.js"></script>
+</body>
+</html>

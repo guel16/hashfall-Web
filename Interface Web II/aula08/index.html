@@ -1,0 +1,67 @@
+2. Prática: Estilo Tipográfico Avançado
+Observe como este código aplica cores em diferentes formatos e utiliza uma tipografia externa para criar contraste:
+
+<!DOCTYPE html>
+<html lang="pt-pt">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Importando fontes do Google para usar no CSS -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Roboto&display=swap" rel="stylesheet">
+    <style>
+        body {
+            /* Cor de fundo usando sistema HEX (Cinza muito claro) */
+            background-color: #fdfdfd;
+            /* Cor do texto principal usando RGB (Preto suave) */
+            color: rgb(40, 40, 40);
+            /* Definindo a fonte Roboto (Sans-Serif) como padrão */
+            font-family: 'Roboto', sans-serif;
+            font-size: 18px;
+            /* Espaçamento entre linhas para melhorar a leitura */
+            line-height: 1.8;
+        }
+
+        h1 {
+            /* Cor usando nome da cor (Sienna) */
+            color: sienna;
+            /* Fonte Playfair (Serifada) para títulos elegantes */
+            font-family: 'Playfair Display', serif;
+            font-size: 48px;
+            margin-bottom: 10px;
+            /* Espaçamento entre letras para um aspeto de revista */
+            letter-spacing: -1px;
+        }
+
+        .destaque-cor {
+            /* Cor de fundo usando HEX com opacidade (transparência) */
+            background-color: #ffd70055;
+            /* Amarelo Ouro com 55 de transparência */
+            padding: 5px 10px;
+            font-weight: 700;
+            /* Peso da fonte: Negrito */
+        }
+
+        footer {
+            text-align: center;
+            font-size: 14px;
+            color: #888;
+            /* Transformação: deixa tudo em maiúsculas */
+            text-transform: uppercase;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>A Arte da Leitura</h1>
+        <p>Design não é apenas o que se vê, é como se <span class="destaque-cor">percebe</span>.</p>
+    </header>
+    <main>
+        <p> Quando escolhemos as cores certas, guiamos o olhar do utilizador. A tipografia correta garante que a
+            mensagem chegue sem esforço. </p>
+    </main>
+    <footer> Direitos de Design Reservados &copy; 2026 </footer>
+</body>
+
+</html>

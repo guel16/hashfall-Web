@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsividade - Among Us</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f0f1a;
+            color: #fff;
+            padding: 20px;
+        }
+
+        /* 03 */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #1a1a2e;
+            padding: 16px 32px;
+            color: #fff;
+        }
+
+        .menu-links {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .menu-links a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        /* 01 */
+        .grid-tripulantes {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 12px;
+            margin: 40px 0;
+        }
+
+        .card-cor {
+            padding: 30px;
+            text-align: center;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        .vermelho {
+            background-color: #c51111;
+        }
+
+        .azul {
+            background-color: #132ed1;
+        }
+
+        .verde {
+            background-color: #117f12;
+        }
+
+        .rosa {
+            background-color: #ed54ba;
+        }
+
+        .laranja {
+            background-color: #f27d0c;
+        }
+
+        .amarelo {
+            background-color: #f6f657;
+            color: #000;
+        }
+
+        /* 02 */
+        .container-tripulante {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            padding: 20px;
+            border: 2px solid #333;
+            border-radius: 12px;
+            width: 150px;
+            margin: 20px auto;
+            background: #1e1e30;
+        }
+
+        .cabeca {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: #c51111;
+        }
+
+        .info-tripulante {
+            text-align: center;
+        }
+
+        .info-tripulante h3,
+        .info-tripulante p {
+            margin: 0;
+        }
+
+        /* MEDIA QUERIES DE ADAPTAÇÃO */
+
+        /* 03 e 01 - Telas de Tablet (768px ou menos) */
+        @media (max-width: 768px) {
+
+            /* 01 */
+            .grid-tripulantes {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* 03 e 01 - Telas de Celular (600px ou menos) */
+        @media (max-width: 600px) {
+
+            /* 03 */
+            .navbar {
+                flex-direction: column;
+                align-items: center;
+                gap: 12px;
+            }
+
+            .menu-links {
+                flex-direction: column;
+                gap: 8px;
+                text-align: center;
+            }
+        }
+
+        /* 02 - Telas Maiores (600px ou mais) */
+        @media (min-width: 600px) {
+
+            /* 02 */
+            .container-tripulante {
+                flex-direction: row;
+                width: 280px;
+                gap: 16px;
+            }
+
+            .info-tripulante {
+                text-align: left;
+            }
+        }
+
+        /* 01 - Telas muito pequenas (480px ou menos) */
+        @media (max-width: 480px) {
+
+            /* 01 */
+            .grid-tripulantes {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Among Us</div>
+        <ul class="menu-links">
+            <li><a href="#">Mapa</a></li>
+            <li><a href="#">Tripulantes</a></li>
+            <li><a href="#">Tarefas</a></li>
+        </ul>
+    </nav>
+
+    <div class="grid-tripulantes">
+        <div class="card-cor vermelho">Red</div>
+        <div class="card-cor azul">Blue</div>
+        <div class="card-cor verde">Green</div>
+        <div class="card-cor rosa">Pink</div>
+        <div class="card-cor laranja">Orange</div>
+        <div class="card-cor amarelo">Yellow</div>
+    </div>
+
+    <div class="container-tripulante">
+        <div class="cabeca"></div>
+        <div class="info-tripulante">
+            <h3>Red</h3>
+            <p>Engenheiro</p>
+        </div>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Efeitos de Transparência - Stranger Things</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #111;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            gap: 30px;
+            padding: 20px;
+        }
+
+        /* 01 */
+        .botao-invertido {
+            background-color: rgba(139, 0, 0, 0.8);
+            color: #fff;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 6px;
+            font-size: 1rem;
+            cursor: pointer;
+        }
+
+        /* 02 */
+        .container-overlay {
+            position: relative;
+            width: 400px;
+            height: 250px;
+            background: #ccc;
+        }
+
+        .container-overlay img {
+            width: 100%;
+            display: block;
+        }
+
+        .overlay-simples {
+            position: absolute;
+            inset: 0;
+            background: rgba(20, 0, 40, 0.5);
+            color: rgba(255, 50, 50, 0.9);
+            padding: 20px;
+        }
+
+        /* 03 */
+        .card-cena {
+            position: relative;
+            width: 400px;
+            height: 250px;
+        }
+
+        .camada-gradiente {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to bottom, transparent 40%, rgba(20, 0, 40, 0.95));
+        }
+
+        .texto-cena {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            color: #fff;
+            margin: 0;
+        }
+
+        /* 04 */
+        .camada-blend {
+            position: absolute;
+            inset: 0;
+            background: #e74c3c;
+            mix-blend-mode: multiply;
+            /* Escolhido multiply pelo tom mais escuro e sinistro */
+            opacity: 0.3;
+        }
+
+        /* 05 */
+        .portal-container {
+            position: relative;
+            width: 400px;
+            height: 250px;
+        }
+
+        .portal-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(20, 0, 40, 0.5);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.4s;
+        }
+
+        .portal-overlay:hover {
+            background: rgba(20, 0, 40, 0.15);
+        }
+
+        .portal-titulo {
+            mix-blend-mode: screen;
+            color: #ff4444;
+            font-size: 2rem;
+            margin: 0;
+        }
+
+        .portal-badge {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: rgba(255, 50, 50, 0.85);
+            color: #fff;
+            padding: 4px 10px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <button class="botao-invertido">Entrar no Upside Down</button>
+
+    <div class="container-overlay">
+        <img src="https://picsum.photos/400/250" alt="Cenário">
+        <div class="overlay-simples">
+            <h2>The Upside Down</h2>
+        </div>
+    </div>
+
+    <div class="card-cena">
+        <img src="https://picsum.photos/400/250" alt="Cenário" style="width:100%; display:block;">
+        <div class="camada-gradiente"></div>
+        <div class="camada-blend"></div>
+        <div class="texto-cena">
+            <h3>Cena Misteriosa</h3>
+            <p>O perigo espreita na escuridão.</p>
+        </div>
+    </div>
+
+    <div class="portal-container">
+        <img src="https://picsum.photos/400/250" alt="Cenário" style="width:100%; display:block;">
+        <div class="portal-overlay">
+            <h1 class="portal-titulo">Hawkins, Indiana</h1>
+        </div>
+        <span class="portal-badge">1983</span>
+    </div>
+
+</body>
+
+</html>

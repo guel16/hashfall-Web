@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+
+<head>
+    <meta charset="UTF-8">
+    <title>O Jogo das Margens - Exercícios</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            background-color: #f0f0f0;
+            padding: 20px;
+            border: 2px solid #ccc;
+        }
+
+        /* 04 */
+        .bloco-vizinho {
+            background-color: #e67e22;
+            padding: 15px;
+            margin: 20px 0 40px 10px;
+        }
+
+        /* 01 */
+        .bloco-vizinho:first-child {
+            margin-bottom: 100px;
+        }
+
+        /* 02 */
+        .caixa-central {
+            width: 50%;
+            background-color: #8e44ad;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            margin: 50px auto;
+            /* 03 */
+            margin-left: -50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="bloco-vizinho"> Bloco Vizinho 1 </div>
+        <div class="bloco-vizinho"> Bloco Vizinho 2 </div>
+        <div class="caixa-central"> Caixa Central </div>
+    </div>
+
+</body>
+
+</html>

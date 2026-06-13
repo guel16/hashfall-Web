@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Aula 07 - Meu Primeiro CSS</title>
+    <style>
+        /* SELETOR DE TIPO: Afeta todas as tags 'body' */
+        body {
+            /* ALTERAÇÃO 1: Cor de fundo alterada para azul piscina claro */
+            background-color: #e0f7fa;
+            font-family: Arial, sans-serif;
+        }
+
+        /* SELETOR DE TIPO: Afeta todos os títulos 'h1' */
+        h1 {
+            color: navy;
+            text-align: center;
+            /* ALTERAÇÃO 2: Propriedade adicionada para deixar o texto em maiúsculas */
+            text-transform: uppercase;
+        }
+
+        /* SELETOR DE CLASSE: Afeta qualquer tag com class="card" */
+        .card {
+            background-color: white;
+            padding: 20px;
+            /* ALTERAÇÃO 3: border-radius mudado para 0px (cantos retos) e adicionada borda azul marinho */
+            border-radius: 0px;
+            border: 2px solid navy;
+            margin: 20px auto;
+            width: 300px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        /* SELETOR DE ID: Afeta apenas o elemento único com id="destaque" */
+        #destaque {
+            color: crimson;
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        /* ALTERAÇÃO 4: Nova classe criada para o teste de prioridade */
+        .texto-azul {
+            color: blue;
+        }
+
+        /* ALTERAÇÃO 5: Novo seletor de tipo para a tag 'p' adicionando espaçamento */
+        p {
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Iniciando no Mundo Visual</h1>
+
+    <div class="card">
+        <p>Este é um cartão estilizado com classe.</p>
+
+        <p id="destaque" class="texto-azul">Eu sou um texto de destaque único!</p>
+    </div>
+
+    <p style="text-align: center; color: gray;"> Texto centralizado via CSS Inline. </p>
+</body>
+
+</html>

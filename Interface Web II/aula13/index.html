@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox - Galeria de Personagens</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            background: #f7f7f7;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 40px;
+        }
+
+        /* 01 */
+        .container-linha {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+        }
+
+        .card-heroi {
+            width: 100px;
+            height: 120px;
+            border-radius: 8px;
+            color: #fff;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .heroi-1 {
+            background-color: #e74c3c;
+        }
+
+        .heroi-2 {
+            background-color: #3498db;
+        }
+
+        .heroi-3 {
+            background-color: #2ecc71;
+        }
+
+        /* 02 */
+        .card-vertical {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            background-color: #f0f0f0;
+            padding: 20px;
+            border-radius: 12px;
+            width: 200px;
+            text-align: center;
+        }
+
+        .foto-perfil {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background-color: #3498db;
+        }
+
+        .card-vertical h3 {
+            margin: 12px 0 6px 0;
+        }
+
+        .card-vertical p {
+            margin: 0;
+            color: #555;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container-linha">
+        <div class="card-heroi heroi-1">Herói 1</div>
+        <div class="card-heroi heroi-2">Herói 2</div>
+        <div class="card-heroi heroi-3">Herói 3</div>
+    </div>
+
+    <div class="card-vertical">
+        <div class="foto-perfil"></div>
+        <h3>Nome do Herói</h3>
+        <p>Descrição curta do personagem e suas habilidades.</p>
+    </div>
+
+</body>
+
+</html>

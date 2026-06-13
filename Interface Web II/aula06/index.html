@@ -1,0 +1,61 @@
+<form action="#" method="POST">
+
+    <fieldset>
+        <legend>Escolha o seu Plano de Subscrição</legend>
+
+        <input type="radio" id="plano-basico" name="plano" value="basico" checked>
+        <label for="plano-basico">Básico (Gratuito)</label><br>
+
+        <input type="radio" id="plano-premium" name="plano" value="premium">
+        <label for="plano-premium">Premium (9.99€/mês)</label><br>
+
+        <input type="radio" id="plano-empresarial" name="plano" value="empresarial">
+        <label for="plano-empresarial">Empresarial (49.99€/mês)</label>
+    </fieldset>
+    <br>
+
+    <fieldset>
+        <legend>Interesses Técnicos (Marque todos os que desejar)</legend>
+
+        <input type="checkbox" id="html" name="interesse" value="html">
+        <label for="html">HTML5 Semântico</label><br>
+
+        <input type="checkbox" id="css" name="interesse" value="css">
+        <label for="css">CSS3 Avançado</label><br>
+
+        <input type="checkbox" id="js" name="interesse" value="javascript">
+        <label for="js">JavaScript Dynamic</label><br>
+
+        <input type="checkbox" id="uiux" name="interesse" value="uiux">
+        <label for="uiux">Design UI/UX</label>
+    </fieldset>
+    <br>
+
+    <fieldset>
+        <legend>Informações de Perfil</legend>
+
+        <label for="pais">País de Residência:</label><br>
+        <select id="pais" name="nacionalidade">
+            <option value="pt" selected>Portugal</option>
+            <option value="br">Brasil</option>
+            <option value="ao">Angola</option>
+        </select>
+        <br><br>
+
+        <label for="cidade">Cidade Favorita:</label><br>
+        <select id="cidade" name="cidade_favorita">
+            <option value="lisboa">Lisboa</option>
+            <option value="porto">Porto</option>
+            <option value="sao-paulo">São Paulo</option>
+            <option value="luanda">Luanda</option>
+        </select>
+        <br><br>
+
+        <label for="bio">Conte-nos um pouco sobre a sua experiência:</label><br>
+        <textarea id="bio" name="mensagem" rows="5" cols="40" maxlength="200"
+            placeholder="Máximo de 200 caracteres..."></textarea>
+    </fieldset>
+    <br>
+
+    <button type="submit">Submeter Pedido</button>
+</form>

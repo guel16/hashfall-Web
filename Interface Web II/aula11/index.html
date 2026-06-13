@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel Demon Slayer - Exercícios CSS</title>
+    <style>
+      /* 05 */
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        gap: 40px;
+        background-image: url('https://picsum.photos/1920/1080');
+        background-size: cover;
+        background-attachment: fixed;
+      }
+
+      /* 01 */
+      .cartao {
+        width: 350px;
+        height: 150px;
+        color: #fff;
+        text-align: center;
+        /* 02 */
+        background-image: linear-gradient(to right, #020024, #00d4ff);
+        border: 2px solid #00d4ff;
+        border-radius: 10px;
+        /* 03 */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      /* 03 */
+      .cartao p {
+        opacity: 0.7;
+      }
+
+      /* 04 */
+      .painel-hashiras {
+        display: flex;
+        gap: 20px;
+      }
+
+      /* 04 */
+      .mini-card {
+        color: #fff;
+        background-color: rgba(255, 255, 255, 0.1);
+        padding: 15px;
+        border: 1px solid #fff;
+        /* 05 */
+        opacity: 0.6;
+        transition: opacity 0.3s;
+      }
+
+      /* 05 */
+      .mini-card:hover {
+        opacity: 1;
+      }
+    </style>
+  </head>
+  <body>
+
+    <div class="cartao">
+      <h2>Tanjiro Kamado</h2>
+      <p>Respiração da Água - Décima Forma</p>
+    </div>
+
+    <div class="painel-hashiras">
+      <div class="mini-card">Rengoku</div>
+      <div class="mini-card">Giyu</div>
+      <div class="mini-card">Shinobu</div>
+    </div>
+
+  </body>
+</html>

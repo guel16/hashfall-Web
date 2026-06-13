@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 12: Assincronia e APIs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Botão que dispara o evento -->
+    <button id="btn-portal">Abrir Portal (Fetch API)</button>
+
+    <!-- Animação de Carregamento (Começa oculta com a classe 'hidden') -->
+    <div id="loader" class="hidden">
+        <div class="portal-loader"></div>
+        <p>Sintonizando dimensão...</p>
+    </div>
+
+    <!-- Container que vai receber o HTML do JavaScript -->
+    <div id="resultado-api">
+        <p>O portal está fechado.</p>
+    </div>
+
+    <!-- EXERCICIOS -->
+     <div>
+      <h3>01 - Primeiro Contacto</h3>
+      <button id="btn-rick">Buscar Dados do Rick</button>
+    </div>
+
+    <div>
+      <h3>02 - Tratamento de Anomalias</h3>
+      <button id="btn-erro">Disparar URL Falsa</button>
+    </div>
+
+    <div>
+      <h3>03 - Listagem de Dimensões</h3>
+      <button id="btn-planetas">Buscar Planetas</button>
+      <ul id="lista-planetas"></ul>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
